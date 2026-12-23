@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "my-portfolio",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-17",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  // No id on purpose: wrangler creates the storage on the first deploy and reuses it after that.
+  "kv_namespaces": [{ "binding": "GUESTBOOK" }],
+  "observability": { "enabled": true }
+}
